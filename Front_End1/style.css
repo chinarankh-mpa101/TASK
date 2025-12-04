@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.Card{
+    width: 400px;
+    height: 550px;
+    box-shadow: 1px 1px 40px 1px rgba(112, 111, 111, 0.418);
+    border-radius: 10px;
+    position: relative;
+   
+}
+
+.image{
+    width:100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 10px 10px 0px 0px;
+
+}
+
+.text{
+    width: 90%;
+    height: 20px;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+    color: rgb(78, 78, 78);
+    
+}
+
+.icons{
+    margin-top: 50px;
+    margin-left: 10px;
+    
+
+}
+
+.icons2{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+}
+
+.iconsDiv{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px 0px ;
+    div{
+        padding: 0px 5px ;
+        p{
+            padding-bottom: 6px;
+
+        }
+    }
+}
+
+.spans{
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+}
+
+.forsale{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+
+.fa-heart{
+    
+    position: absolute;
+    top: 10px;
+    right: 13px;
+
+}

@@ -1,0 +1,32 @@
+
+.container{
+    width: 350px;
+    border: 2px solid rgb(194, 190, 190);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.textDiv{
+    height: 200px;
+}
+
+.mainDivs{
+    background-color: red;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    color: white;
+    height: 50px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}

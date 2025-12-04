@@ -1,0 +1,66 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    background-color: red;
+    
+}
+
+div{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+}
+
+#txtTeleqraf{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.fa-regular{
+    color: white;
+    font-size: 25px;
+}
+
+
+.buttons{
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    height: 30px;
+    margin-top: 20px;
+    color: white;
+
+}
+
+
+.input-field {
+  background: transparent;
+  border: none;
+  outline: none;
+  
+}
+ 
+.Texts{
+ 
+    ul{
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+        gap: 21px;
+        color: black;
+        font-weight: bold;
+
+    }
+}
+
+
+#imgZelenski{
+    width: 300px;
+}
